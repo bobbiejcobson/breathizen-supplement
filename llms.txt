@@ -1,0 +1,29 @@
+# BreathiZen Product Guide
+
+> Independent, affiliate-funded information page about the BreathiZen supplement, a five-ingredient liquid marketed for respiratory and lung wellness. Not the manufacturer or seller. Facts checked 2 December 2026.
+
+## Key facts
+- Form and use: liquid; 4 pumps (0.60 mL) into the mouth or onto the tongue once daily per the seller.
+- Supply: label shows 2 oz (60 mL); seller describes 30 days per bottle.
+- Allergens: no statement published; contains pineapple-derived bromelain, lemon and mushroom extract.
+- No clinical trial of the finished product was found; only the mullein extract ratio (10:1) is disclosed.
+- Listed ingredients: Mullein Leaf Extract (10:1); Ginger Root Extract; Bromelain Powder (pineapple); Organic Lemon Extract; Organic Cordyceps militaris Fruit Extract
+- Package prices shown: 2 Bottles $79/bottle ($9.99 Shipping), 3 Bottles $69/bottle (FREE Shipping), 6 Bottles $49/bottle (FREE Shipping)
+- Seller guarantee: 60 days (seller terms apply)
+- Retailer: BuyGoods
+
+## Main pages
+- [Home](https://breathizen-supplement.vercel.app/): overview and product information
+- [Ingredients](https://breathizen-supplement.vercel.app/#ingredients): published ingredients and amounts
+- [Comparison](https://breathizen-supplement.vercel.app/#comparison): how to compare it with other supplements
+- [Pricing](https://breathizen-supplement.vercel.app/#pricing): package options
+- [FAQ](https://breathizen-supplement.vercel.app/#faq): 10 questions
+- [Sources](https://breathizen-supplement.vercel.app/#sources): educational resources
+
+## Legal
+- [Privacy Policy](https://breathizen-supplement.vercel.app/privacy-policy/)
+- [Terms of Use](https://breathizen-supplement.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://breathizen-supplement.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://breathizen-supplement.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://breathizen-supplement.vercel.app/shipping-policy/)
+- [Refund Policy](https://breathizen-supplement.vercel.app/refund-policy/)
